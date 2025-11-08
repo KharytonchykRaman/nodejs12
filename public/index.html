@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script defer src="/js/script.js"></script>
+  </head>
+  <body>
+    <button id="dumpButton">download dump</button>
+    <button id="renderButton">render students</button>
+    <button id="getJsonButton">get json</button>
+    <button id="getTopCoinButton">get top by coin</button>
+    <button id="getTopAvgButton">get top by avg</button>
+
+    <div class="forms-container">
+      <form id="createStudentFrom">
+        <label>create student form</label>
+
+        <img src="" alt="аватарка" class="avatar-preview" id="preview" />
+        <input type="text" name="full_name" placeholder="full name" required />
+        <input type="hidden" name="avatar_url" id="avatarInput" />
+        <input type="text" name="group" placeholder="group" required />
+        <input
+          type="number"
+          name="diamonds_count"
+          placeholder="diamonds number"
+          required
+        />
+        <input
+          type="number"
+          name="coins_count"
+          placeholder="coins number"
+          required
+        />
+        <input
+          type="number"
+          name="gpa_score"
+          placeholder="gpa score"
+          required
+        />
+        <input
+          type="number"
+          name="attendance_percents"
+          placeholder="attendance percent"
+        />
+        <input type="text" name="age" placeholder="age" required />
+        <input type="text" name="email" placeholder="email" required />
+        <input type="text" name="phone_number" placeholder="phone number" />
+        <button id="randomAvatarButton" type="button">random avatar</button>
+        <button id="createStudentButton">create student</button>
+      </form>
+
+      <form id="createRandomGroupForm">
+        <label>create random group form</label>
+        <input type="text" name="group" placeholder="group" required />
+        <input
+          type="number"
+          name="amount"
+          placeholder="amout of students"
+          required
+        />
+        <button>create random group</button>
+      </form>
+
+      <form id="sendGiftsForm">
+        <label>send random gifts form</label>
+        <input type="number" name="diamonds" placeholder="diamonds" required />
+        <input type="number" name="coins" placeholder="coins" required />
+        <input type="text" name="group" placeholder="group" />
+        <input
+          type="number"
+          name="studentsNumber"
+          placeholder="amout of students"
+        />
+        <button>send random gifts</button>
+      </form>
+    </div>
+
+    <div class="student-card-container" id="container"></div>
+    <textarea
+      id="responseText"
+      placeholder="response will be here"
+      readonly
+    ></textarea>
+  </body>
+</html>

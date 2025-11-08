@@ -1,0 +1,51 @@
+<div class="student-card">
+  <!-- Шапка карточки -->
+  <div class="student-card__header">
+    <div class="student-card__avatar">
+      <img src="/imgs/{{ avatar_url }}" alt="Фото {{ full_name }}" />
+    </div>
+    <h2 class="student-card__name">{{ full_name }}</h2>
+  </div>
+
+  <div class="student-card__body">
+    <p class="student-card__group">Группа: {{ group }}</p>
+
+    <div class="student-card__rewards">
+      <span class="reward reward--diamond">
+        <i class="fas fa-gem"></i> {{ diamonds_count }}
+      </span>
+      <span class="reward reward--coin">
+        <i class="fas fa-coins"></i> {{ coins_count }}
+      </span>
+    </div>
+
+    <div class="student-card__stats">
+      <div class="stat-item">
+        <div class="stat-item__badge stat-item__badge--gpa">
+          {{ gpa_score }}
+        </div>
+        <span class="stat-item__label">Средний балл</span>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item__badge stat-item__badge--attendance">
+          {{ attendance_percent }}
+        </div>
+        <span class="stat-item__label">Посещение, %</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="student-card__footer">
+    <ul class="contact-info">
+      <li class="contact-info__item">
+        <i class="fas fa-user-clock"></i> Возраст: {{ age }} лет
+      </li>
+      <li class="contact-info__item">
+        <i class="fas fa-envelope"></i> {{ email }}
+      </li>
+      <li class="contact-info__item">
+        <i class="fas fa-phone-alt"></i> {{ phone_number }}
+      </li>
+    </ul>
+  </div>
+</div>
